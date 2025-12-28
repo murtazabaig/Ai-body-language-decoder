@@ -43,11 +43,4 @@ To run the AI Body Language Decoder, execute the following command:
 - The application will display the detected body language class and its probability.
 - Posture and gesture labels appear in the status box.
 
-## Sample Outputs
-- Face, hand, and pose detection samples:
 
-  ![Sample Image 1](images/3.png)
-
-
-## Acknowledgements
-This project is powered by [MediaPipe](https://google.github.io/mediapipe/), a robust framework for building multimodal applied machine learning pipelines.
